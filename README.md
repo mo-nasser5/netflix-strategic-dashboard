@@ -1,5 +1,5 @@
 ## 🚀 Dashboard Preview
-![Netflix Dashboard Preview](Screenshot(169).png)
+![Netflix Dashboard Preview](Screenshot (169).png)
 > *Interactive insights including content growth, genre distribution, and global production footprints.*
 # 🎬 Netflix Strategic Data Intelligence Dashboard
 
