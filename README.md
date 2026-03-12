@@ -1,3 +1,6 @@
+## 🚀 Dashboard Preview
+![Netflix Dashboard Preview](Screenshot(169).png)
+> *Interactive insights including content growth, genre distribution, and global production footprints.*
 # 🎬 Netflix Strategic Data Intelligence Dashboard
 
 An interactive web-based dashboard built with **Python**, **Dash**, and **Plotly** to visualize Netflix's global content strategy and production trends.
